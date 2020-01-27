@@ -73,3 +73,9 @@ PROJECT PRACTICE - "World Populations SQL Practice"
 > WHERE 
 >   country = 'Indonesia' 
 >   and year = 2010; 
+
+________________________________________________________________________________________________________________
+20200127 
+
+You earned an achievement!
+Completed Project RPA Fraud Detection
