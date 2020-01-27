@@ -43,33 +43,33 @@ MODULE COMPLETED - WRITING QUERIES
 ________________________________________________________________________________________________________________
 PROJECT PRACTICE - "World Populations SQL Practice"
 
--- This is the first query:
+> -- This is the first query:
 
-SELECT DISTINCT population from population_years
-WHERE country = "Gabon"
-LIMIT 1;
+> SELECT DISTINCT population from population_years
+> WHERE country = "Gabon"
+> LIMIT 1;
 
--- lowest population 
-SELECT DISTINCT country from population_years
-WHERE year = 2005
-ORDER BY population ASC
-LIMIT 10;
+> -- lowest population 
+> SELECT DISTINCT country from population_years
+> WHERE year = 2005
+> ORDER BY population ASC
+> LIMIT 10;
 
--- distinct countries 
-SELECT DISTINCT country from population_years
-WHERE year = 2010 AND population > 1000000;
+> -- distinct countries 
+> SELECT DISTINCT country from population_years
+> WHERE year = 2010 AND population > 1000000;
 
--- word 'islands'
-SELECT DISTINCT country from population_years
-WHERE country LIKE '%Islands%';
+> -- word 'islands'
+> SELECT DISTINCT country from population_years
+> WHERE country LIKE '%Islands%';
 
--- indonesia 
-SELECT population from population_years
-WHERE 
-  country = 'Indonesia' 
-  and year = 2000; 
+> -- indonesia 
+> SELECT population from population_years
+> WHERE 
+>   country = 'Indonesia' 
+>   and year = 2000; 
 
-SELECT population from population_years
-WHERE 
-  country = 'Indonesia' 
-  and year = 2010; 
+> SELECT population from population_years
+> WHERE 
+>   country = 'Indonesia' 
+>   and year = 2010; 
