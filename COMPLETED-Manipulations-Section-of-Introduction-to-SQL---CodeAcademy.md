@@ -35,3 +35,11 @@ AND and OR combines multiple conditions.
 ORDER BY sorts the result.
 LIMIT specifies the maximum number of rows that the query will return.
 CASE creates different outputs.
+
+________________________________________________________________________________________________________________
+
+MODULE COMPLETED - WRITING QUERIES
+
+________________________________________________________________________________________________________________
+PROJECT PRACTICE - "World Populations SQL Practice"
+
