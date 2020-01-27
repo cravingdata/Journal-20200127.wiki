@@ -57,7 +57,7 @@ PROJECT PRACTICE - "World Populations SQL Practice"
 
 > -- distinct countries 
 > SELECT DISTINCT country from population_years
-> WHERE year = 2010 AND population > 1000000;
+> WHERE year = 2010 AND population > 100;
 
 > -- word 'islands'
 > SELECT DISTINCT country from population_years
