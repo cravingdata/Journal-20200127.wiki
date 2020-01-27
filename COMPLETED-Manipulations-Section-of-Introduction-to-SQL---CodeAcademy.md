@@ -82,5 +82,12 @@ Completed Project RPA Fraud Detection
 
 ________________________________________________________________________________________________________________
 20200127 
+
 -- CODE OF WORK
 https://gist.github.com/ad7ac9ebc35cb23787a008b7b28bfd5e
+
+________________________________________________________________________________________________________________
+20200127 
+
+You earned an achievement!
+Completed Project RPA Customer Segmentation
