@@ -106,3 +106,9 @@ ________________________________________________________________________________
 20200127 - Aggregate Functions Practice 
 
 https://gist.github.com/9991827823e3098916a3a198457a1c55
+
+________________________________________________________________________________________________________________
+20200127 
+
+You earned an achievement!
+Lesson Completed: Code Challenge: Aggregate Functions
