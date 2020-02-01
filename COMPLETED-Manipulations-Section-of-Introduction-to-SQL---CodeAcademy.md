@@ -112,3 +112,9 @@ ________________________________________________________________________________
 
 You earned an achievement!
 Lesson Completed: Code Challenge: Aggregate Functions
+
+________________________________________________________________________________________________________________
+20200201
+
+You earned an achievement!
+Completed Project How to Hack Hacker News
