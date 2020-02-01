@@ -124,3 +124,8 @@ ________________________________________________________________________________
 
 You earned an achievement!
 Completed Project The Metropolitan Museum of Art
+
+________________________________________________________________________________________________________________
+20200201
+You earned an achievement!
+Completed Project Cryptocurrency Exchange
