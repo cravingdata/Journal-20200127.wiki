@@ -118,3 +118,9 @@ ________________________________________________________________________________
 
 You earned an achievement!
 Completed Project How to Hack Hacker News
+
+________________________________________________________________________________________________________________
+20200201
+
+You earned an achievement!
+Completed Project The Metropolitan Museum of Art
