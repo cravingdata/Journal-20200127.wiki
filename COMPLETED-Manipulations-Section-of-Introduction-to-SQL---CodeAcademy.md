@@ -134,3 +134,8 @@ ________________________________________________________________________________
 20200202
 You earned an achievement!
 Lesson Completed: Multiple Tables
+
+________________________________________________________________________________________________________________
+20200202
+You earned an achievement!
+Milestone Completed: SQL: Intermediate
