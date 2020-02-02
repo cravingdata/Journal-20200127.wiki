@@ -129,3 +129,8 @@ ________________________________________________________________________________
 20200201
 You earned an achievement!
 Completed Project Cryptocurrency Exchange
+
+________________________________________________________________________________________________________________
+20200202
+You earned an achievement!
+Lesson Completed: Multiple Tables
