@@ -139,3 +139,8 @@ ________________________________________________________________________________
 20200202
 You earned an achievement!
 Milestone Completed: SQL: Intermediate
+
+________________________________________________________________________________________________________________
+20200205
+You earned an achievement!
+Module Completed: Go Off-Platform
