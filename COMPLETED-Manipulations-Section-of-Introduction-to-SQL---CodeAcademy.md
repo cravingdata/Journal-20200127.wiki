@@ -144,3 +144,8 @@ ________________________________________________________________________________
 20200205
 You earned an achievement!
 Module Completed: Go Off-Platform
+
+________________________________________________________________________________________________________________
+20200205
+You earned an achievement!
+Milestone Completed: Go Off-Platform with SQL
