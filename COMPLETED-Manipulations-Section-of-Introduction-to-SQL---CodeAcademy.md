@@ -149,3 +149,8 @@ ________________________________________________________________________________
 20200205
 You earned an achievement!
 Milestone Completed: Go Off-Platform with SQL
+
+________________________________________________________________________________________________________________
+20200208
+You earned an achievement!
+Lesson Completed: Usage Funnels
